@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Artur Rakhimkulov",
+    "label": "Fullstack Developer (TypeScript, Node.js, React, Go)",
+    "email": "q3032002@gmail.com",
+    "url": "https://artur-rahimkulov.github.io/resume/",
+    "summary": "Fullstack developer with about 5 years of commercial experience in industrial automation (SCADA for oil & gas), MarTech and B2B. Owns features end to end. Uses AI agents daily and built a multi-agent development pipeline on Claude Code (orchestrator, implementer, test-author, reviewer, fixer, integrator roles; per-task git worktree and isolated docker-compose), ~1000 commits in 6 weeks on a clinic internal portal.",
+    "location": { "city": "Ufa", "countryCode": "RU" },
+    "profiles": [
+      { "network": "GitHub", "username": "Artur-Rahimkulov", "url": "https://github.com/Artur-Rahimkulov" },
+      { "network": "LinkedIn", "username": "artur-rakhimkulov", "url": "https://www.linkedin.com/in/artur-rakhimkulov" },
+      { "network": "Telegram", "username": "Jsdeveloper2002", "url": "https://t.me/Jsdeveloper2002" },
+      { "network": "hh.ru", "url": "https://hh.ru/resume/31ed84f4ff1153afb20039ed1f6e3246765564" }
+    ]
+  },
+  "work": [
+    {
+      "name": "Mango Telecom (Mango Office)",
+      "position": "Fullstack Developer",
+      "startDate": "2025-02",
+      "summary": "IP telephony and marketing tech.",
+      "highlights": [
+        "REST endpoints collecting and aggregating marketing events and forwarding them to external CRMs (up to 50,000 events/day)",
+        "RabbitMQ async worker for heavy audience-upload processing, stabilizing main API response time",
+        "Integrations with Medme and Yclients, inbound webhooks",
+        "React + TypeScript integration UIs and admin sections",
+        "Maintenance and migration of legacy PHP/Yii code"
+      ]
+    },
+    {
+      "name": "OZNA Group",
+      "position": "Fullstack Developer",
+      "startDate": "2023-09",
+      "endDate": "2025-02",
+      "summary": "SCADA/ICS for oil & gas (AVTOGDIS).",
+      "highlights": [
+        "Telemetry collection backend (Node.js, PostgreSQL) handling up to 10,000 readings/sec",
+        "ClickHouse time-series storage; analytics reports became 4x faster",
+        "React + TypeScript SCADA frontend: mimic diagrams, real-time dashboards over WebSocket",
+        "draw.io and Penpot integrated via API for mimic diagram editing",
+        "Redis for inter-service communication and sessions"
+      ]
+    },
+    {
+      "name": "OZNA Group",
+      "position": "Fullstack Developer",
+      "startDate": "2022-02",
+      "endDate": "2023-09",
+      "highlights": [
+        "Redmine-API-based time tracking / KPI app (React, Node.js, PostgreSQL) for 100+ employees, manual operations cut 3x",
+        "SCADA UIs and dashboards",
+        "Route-optimization backend (Node.js API, Python scripts, mapping services)"
+      ]
+    }
+  ],
+  "education": [
+    { "institution": "Ufa State Aviation Technical University", "area": "Software Engineering", "endDate": "2024" }
+  ],
+  "skills": [
+    { "name": "Languages", "keywords": ["TypeScript", "JavaScript", "Go"] },
+    { "name": "Backend", "keywords": ["Node.js", "NestJS", "Express", "REST", "GraphQL", "WebSocket"] },
+    { "name": "Frontend", "keywords": ["React", "Next.js", "Vue.js"] },
+    { "name": "Data & messaging", "keywords": ["PostgreSQL", "ClickHouse", "MongoDB", "Redis", "Kafka", "RabbitMQ"] },
+    { "name": "DevOps", "keywords": ["Docker", "Kubernetes", "GitLab CI/CD", "Grafana", "Prometheus", "Jest", "Linux"] },
+    { "name": "AI-assisted development", "keywords": ["Claude Code", "Codex", "multi-agent pipelines"] }
+  ],
+  "languages": [
+    { "language": "Russian", "fluency": "Native" },
+    { "language": "English", "fluency": "B1 (working technical)" }
+  ]
+}
